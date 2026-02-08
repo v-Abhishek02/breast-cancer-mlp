@@ -123,7 +123,7 @@ breast-cancer-mlp/
 
 ## 🚀 Live Demo
 
-🔗 **Live App URL:** *(After Deployment – Streamlit Cloud)*
+🔗 **Live App URL:**(https://breast-cancer-mlp-prediction.streamlit.app/)
 
 ---
 
